@@ -1,24 +1,32 @@
 /* A4 인쇄. 상세가 열려 있으면 그 제품만, 아니면 현재 필터 결과를 인쇄한다. */
 @page { size: A4 portrait; margin: 12mm; }
 :root { background: #fff; font-size: 10pt; }
-.btn, .filters, .count, .detail-bar { display: none !important; }
+.home, .skip, .nav, .call, .link, .btn, .btn-main, .filters, .result, .detail-bar, .summary { display: none !important; }
 .wrap { width: 100%; }
-.top { background: none; color: #000; border-bottom: 1.5pt solid #000; margin-bottom: 5mm; }
+.block { padding: 0; }
+.block-head { display: block; margin-bottom: 3mm; }
+.photo { background: none; }
+.photo img { mix-blend-mode: normal; }
+.top { position: static; background: none; color: #000; border-bottom: 1.5pt solid #000; margin-bottom: 5mm; }
 .top-in { padding: 0 0 2mm; }
-.foot { padding: 4mm 0 0; }
+.foot { padding: 4mm 0 0; background: none; color: #000; }
+.foot-name { display: none; }
+.company { margin-top: 5mm; }
+.company div { display: flex; gap: 2mm; }
 
 /* 목록: 2열, 한 장에 6개 */
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3mm; }
-.card { break-inside: avoid; border-radius: 0; }
-.card a { height: auto; }
+.card { break-inside: avoid; border: .5pt solid #b9c1c4; }
 .card .photo { padding: 2mm; }
-.card .photo img { height: 23mm; }
+.card .photo img { height: 23mm; aspect-ratio: auto; padding: 0; }
 .card-body { padding: 1.5mm 3mm; }
 .print-only { display: block; }
 .specs:empty { display: none; }
 .card-wide { grid-column: 1 / -1; }
 .card-wide .print-only { padding: 0 3mm 3mm; }
-h2 { font-size: 12pt; }
+h2 { font-size: 13pt; }
+.card h3 { font-size: 12pt; }
+.brand-name { font-size: 8pt; line-height: 1.2; }
 .prices { margin-top: 1mm; }
 .prices strong { font-size: 12pt; }
 .card .prices { display: flex; flex-wrap: wrap; gap: 0 5mm; }
@@ -30,16 +38,18 @@ h2 { font-size: 12pt; }
 .compare th, .compare td { padding: 1mm; }
 .badge, .compare th { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 
-/* 상세: A4 한 장 */
+/* 상세 */
 body.has-detail { overflow: visible; }
 body.has-detail > :not(dialog) { display: none; }
 dialog[open] { position: static; width: 100%; height: auto; max-height: none; margin: 0; overflow: visible; border-radius: 0; }
 dialog::backdrop { display: none; }
 .detail { padding: 0; }
-.detail-head { grid-template-columns: 1.2fr 1fr; gap: 6mm; padding: 0; align-items: center; }
-.detail-head .photo img { max-height: 60mm; }
+.detail-cols { grid-template-columns: 1.1fr 1fr; gap: 8mm; }
+.detail-media .photo { padding: 0; }
+.detail-media .photo img { max-height: 65mm; }
+.detail h2 { font-size: 18pt; }
 .detail h3 { margin: 4mm 0 1.5mm; }
 .detail section { break-inside: avoid; }
-.drawing img { max-height: 80mm; }
-.gallery img { height: 28mm; }
+.drawing img { max-height: 85mm; }
+.gallery img { height: 24mm; padding: 1mm; }
 .card .note { margin-top: .5mm; font-size: 7.5pt; }
