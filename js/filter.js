@@ -1,5 +1,5 @@
 // 검색·필터·정렬 규칙. 화면과 무관한 순수 함수만 둔다.
-export const EMPTY = { q: '', category: '', brand: '', width: '', install: '', sort: '' };
+export const EMPTY = { q: '', category: '', brand: '', width: '', install: '', sort: '', view: '' };
 
 const norm = (s) => String(s ?? '').toLowerCase().replace(/[^a-z0-9가-힣]/g, '');
 const band = (width) => Math.floor(width / 100) * 100;
@@ -10,6 +10,12 @@ export const widthBands = (products) =>
   [...new Set(products.filter((p) => p.width).map((p) => band(p.width)))].sort((a, b) => a - b);
 
 export const brandsOf = (products) => [...new Set(products.map((p) => p.brand).filter(Boolean))];
+
+// 상세 아래에 보여 줄 같은 분류 제품. 폭이 있으면 폭이 가까운 순서.
+export const relatedTo = (products, p, count = 4) => products
+  .filter((x) => x.category === p.category && x.id !== p.id)
+  .sort((a, b) => (p.width ? Math.abs((a.width || 0) - p.width) - Math.abs((b.width || 0) - p.width) : 0))
+  .slice(0, count);
 
 export function applyFilter(products, { q, category, brand, width, install, sort }) {
   const key = norm(q);

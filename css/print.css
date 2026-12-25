@@ -1,16 +1,19 @@
-/* A4 인쇄. 상세가 열려 있으면 그 제품만, 아니면 현재 필터 결과를 인쇄한다. */
+/* A4 인쇄. 상세 화면이면 그 제품만, 아니면 현재 필터 결과를 인쇄한다. */
 @page { size: A4 portrait; margin: 12mm; }
 :root { background: #fff; font-size: 10pt; }
-.home, .skip, .nav, .call, .link, .btn, .btn-main, .filters, .result, .detail-bar, .summary { display: none !important; }
+.home, .group, .path, .related, .skip, .nav, .top-search, .tools, .table-box, .foot-links, .call, .link, .btn, .btn-main, .filters, .result, .detail-bar, .summary { display: none !important; }
 .wrap { width: 100%; }
 .block { padding: 0; }
-.block-head { display: block; margin-bottom: 3mm; }
+.block-head { display: block; margin-bottom: 3mm; padding: 0; border: 0; }
+.catalog { display: block; padding: 0; }
 .photo { background: none; }
 .photo img { mix-blend-mode: normal; }
 .top { position: static; background: none; color: #000; border-bottom: 1.5pt solid #000; margin-bottom: 5mm; }
 .top-in { padding: 0 0 2mm; }
 .foot { padding: 4mm 0 0; background: none; color: #000; }
 .foot-name { display: none; }
+.foot-in { display: block; }
+.company div { display: flex; }
 .company { margin-top: 5mm; }
 .company div { display: flex; gap: 2mm; }
 
@@ -39,16 +42,17 @@ h2 { font-size: 13pt; }
 .badge, .compare th { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 
 /* 상세 */
-body.has-detail { overflow: visible; }
-body.has-detail > :not(dialog) { display: none; }
-dialog[open] { position: static; width: 100%; height: auto; max-height: none; margin: 0; overflow: visible; border-radius: 0; }
-dialog::backdrop { display: none; }
+body:not([data-screen="detail"]) #catalog { display: block; }
+main { min-height: 0; }
+body[data-screen="detail"] .foot { display: none; } /* 연락처는 상세 안에 이미 찍힌다 */
+.screen { padding: 0; }
+.screen h1 { font-size: 14pt; }
 .detail { padding: 0; }
 .detail-cols { grid-template-columns: 1.1fr 1fr; gap: 8mm; }
 .detail-media .photo { padding: 0; }
 .detail-media .photo img { max-height: 65mm; }
-.detail h2 { font-size: 18pt; }
-.detail h3 { margin: 4mm 0 1.5mm; }
+.detail h1 { font-size: 18pt; }
+.detail h2 { font-size: 11pt; margin: 4mm 0 1.5mm; }
 .detail section { break-inside: avoid; }
 .drawing img { max-height: 85mm; }
 .gallery img { height: 24mm; padding: 1mm; }

@@ -5,89 +5,108 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>주방·욕실 제품 카탈로그</title>
 <meta name="description" content="싱크볼, 수전, 배수구, 인덕션, 바스케어의 가격과 사이즈를 비교하세요.">
-<meta name="theme-color" content="#c9d6d8">
+<meta name="theme-color" content="#16191b">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/print.css" media="print">
 </head>
-<body>
-<a class="skip" href="#products">제품 목록으로 건너뛰기</a>
+<body data-screen="home">
+<a class="skip" href="#main" data-skip>본문으로 건너뛰기</a>
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="#" data-home><span id="company-name">제품 카탈로그</span></a>
+    <a class="brand" href="#"><span id="company-name">제품 카탈로그</span></a>
     <nav id="nav" class="nav" aria-label="제품 분류"></nav>
+    <a class="top-search" href="#products" data-search aria-label="모델 검색">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.8 12.8 18 18"/></svg><span>모델 검색</span></a>
     <a id="call" class="call" hidden>전화 상담</a>
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
+  <!-- 화면은 셋이다: 홈(.home), 목록(#catalog), 상세(#detail). body의 data-screen에 따라 하나만 보인다 -->
   <!-- 홈 구역의 내용은 js/home.js가 products.json으로 채운다 -->
   <section id="finder" class="finder home"></section>
   <section id="categories" class="wrap block home"></section>
   <section id="highlight" class="home"></section>
 
-  <section class="wrap block home install" aria-labelledby="install-title">
-    <h2 id="install-title">언더와 인셋, 상판에 어떻게 앉나요</h2>
-    <div class="install-grid">
+  <section class="home install-band" aria-labelledby="install-title">
+    <div class="wrap install">
+      <h2 id="install-title">설치 타입</h2>
       <article>
         <svg viewBox="0 0 320 130" role="img" aria-label="언더싱크 단면: 상판 아래에 싱크볼이 붙은 모습">
-          <path class="bowl" d="M58 58H88V112H232V58H262"/><path class="slab" d="M0 28H80V52H0zM240 28H320V52H240z"/>
+          <path class="slab" d="M0 28H84V50H0zM236 28H320V50H236z"/><path class="bowl" d="M50 53H92V112H228V53H270"/><text x="8" y="20">상판</text><text x="160" y="104">싱크볼</text>
         </svg>
         <h3>언더싱크</h3>
         <p>상판 아래에 싱크볼을 붙입니다. 테두리가 상판 위로 올라오지 않습니다.</p>
-        <button type="button" class="link" data-filter="install=under">언더 제품 보기</button>
+        <a class="link" href="#products?category=sink&amp;install=under">언더 제품 보기</a>
       </article>
       <article>
         <svg viewBox="0 0 320 130" role="img" aria-label="인셋싱크 단면: 상판 위에 싱크볼 테두리가 걸친 모습">
-          <path class="slab" d="M0 28H80V52H0zM240 28H320V52H240z"/><path class="bowl" d="M58 24H90V112H230V24H262"/>
+          <path class="slab" d="M0 28H84V50H0zM236 28H320V50H236z"/><path class="bowl" d="M50 25H92V112H228V25H270"/><text x="8" y="20">상판</text><text x="160" y="104">싱크볼</text>
         </svg>
         <h3>인셋싱크</h3>
         <p>상판 구멍에 싱크볼을 넣고 테두리를 위에 걸칩니다. 테두리가 보입니다.</p>
-        <button type="button" class="link" data-filter="install=inset">인셋 제품 보기</button>
+        <a class="link" href="#products?category=sink&amp;install=inset">인셋 제품 보기</a>
       </article>
     </div>
   </section>
 
-  <section id="products" class="wrap block" aria-labelledby="products-title" tabindex="-1">
+  <section id="compare" class="home"></section>
+  <section id="closing" class="wrap block home"></section>
+
+  <section id="catalog" class="wrap screen" aria-labelledby="products-title">
+    <nav id="list-path" class="path" aria-label="현재 위치"></nav>
     <div class="block-head">
-      <h2 id="products-title">전체 제품</h2>
-      <button type="button" class="link" data-print>이 목록 인쇄</button>
-    </div>
-    <form id="filters" class="filters" role="search" aria-label="제품 찾기">
-      <input type="search" id="q" placeholder="모델명 검색 (예: Q8305)" aria-label="모델명 검색" autocomplete="off">
-      <div id="cats" class="chips" role="group" aria-label="분류"></div>
-      <div class="selects">
-        <label id="brand-box">브랜드 <select id="f-brand"></select></label>
-        <label class="sink-only">싱크볼 폭 <select id="f-width"></select></label>
-        <label class="sink-only">설치 타입
-          <select id="f-install">
-            <option value="">전체</option>
-            <option value="under">언더</option>
-            <option value="inset">인셋</option>
-          </select>
-        </label>
-        <label>정렬
-          <select id="f-sort">
-            <option value="">기본</option>
-            <option value="low">낮은 가격순</option>
-            <option value="high">높은 가격순</option>
-          </select>
-        </label>
+      <h1 id="products-title" tabindex="-1">전체 제품</h1>
+      <div class="tools">
+        <div id="view" class="switch" role="group" aria-label="보기 방식">
+          <button type="button" value="">사진</button><button type="button" value="table">규격표</button>
+        </div>
+        <button type="button" class="btn" data-print>인쇄</button>
       </div>
-    </form>
-    <div class="result"><p id="count" role="status"></p><button type="button" id="reset" class="link" hidden>조건 지우기</button></div>
-    <ul id="list" class="grid"></ul>
+    </div>
+    <div class="catalog">
+      <form id="filters" class="filters" role="search" aria-label="제품 찾기">
+        <input type="search" id="q" placeholder="모델명 (예: Q8305)" aria-label="모델명 검색" autocomplete="off">
+        <div id="cats" class="cats" role="group" aria-label="분류"></div>
+        <div class="selects">
+          <label id="brand-box">브랜드 <select id="f-brand"></select></label>
+          <label class="sink-only">싱크볼 폭 <select id="f-width"></select></label>
+          <label class="sink-only">설치 타입
+            <select id="f-install">
+              <option value="">전체</option>
+              <option value="under">언더</option>
+              <option value="inset">인셋</option>
+            </select>
+          </label>
+          <label>정렬
+            <select id="f-sort">
+              <option value="">기본</option>
+              <option value="low">낮은 가격순</option>
+              <option value="high">높은 가격순</option>
+            </select>
+          </label>
+        </div>
+      </form>
+      <div class="results">
+        <div class="result"><p id="count" role="status"></p><button type="button" id="reset" class="link" hidden>조건 지우기</button></div>
+        <ul id="list" class="grid"></ul>
+        <div id="table" class="table-box" tabindex="0" role="region" aria-label="제품 규격표" hidden></div>
+      </div>
+    </div>
   </section>
 
-  <section id="compare" class="home"></section>
+  <section id="detail" class="wrap screen"></section>
 </main>
 
 <footer class="foot">
-  <div class="wrap"><p class="foot-name"></p><dl id="company"></dl></div>
+  <div class="wrap foot-in">
+    <div class="foot-main"><p class="foot-name"></p><dl id="company"></dl></div>
+    <div id="foot-links" class="foot-links"></div>
+  </div>
 </footer>
 
-<dialog id="detail" aria-labelledby="detail-title"></dialog>
 <noscript>이 카탈로그를 보려면 자바스크립트를 켜 주세요.</noscript>
 <script type="module" src="js/app.js"></script>
 </body>

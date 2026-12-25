@@ -11,9 +11,9 @@
 | `source/` | 원본 이미지 (수정하지 않음) |
 | `index.html` | 화면 뼈대 |
 | `css/style.css`, `css/print.css` | 화면 / A4 인쇄 모양 |
-| `js/app.js`, `js/home.js`, `js/views.js`, `js/filter.js` | 동작 / 홈 구역 / 목록·상세 / 검색·필터 규칙 |
+| `js/app.js`, `js/home.js`, `js/views.js`, `js/filter.js` | 화면 전환·동작 / 홈 구역 / 목록·상세 / 검색·필터 규칙 |
 | `fonts/`, `css/fonts.css` | Pretendard 글꼴 (OFL 라이선스) |
-| `tools/check.py` | `products.json` 검사 |
+| `tools/check.py`, `tools/cutout.py` | `products.json` 검사 / 싱크볼 투명 배경 이미지 만들기 |
 | `docs/확인필요.md` | 원본에서 불명확한 값 목록 |
 
 ## 내 컴퓨터에서 보기
@@ -58,6 +58,7 @@ python3 -m http.server 8000
 | `badge` | 사진 위 표시. 예: `"NEW"` |
 | `features`, `notes` | 특징 목록, ※ 안내 문구 |
 | `specs`, `sizes` | 사양·사이즈 표의 `label`(항목)과 `value`(값) |
+| `cutout` | 싱크볼 첫 화면용 투명 배경 이미지 `images/cutout/모델명.webp`. 항목을 적고 `python3 tools/cutout.py`를 실행하면 사진에서 만들어짐 |
 | `drawings`, `gallery` | 도면, 구성품 사진 (`src`, `caption`) |
 | `compare` | 모델 비교표. `values`가 1개면 모든 모델 공통으로 칸을 합침 |
 
@@ -71,7 +72,7 @@ python3 -m http.server 8000
 
 `home`에 제품 `id`를 적습니다. `highlight`와 `compare`는 비우면 그 구역이 사라집니다.
 
-- `hero`: 첫 화면에 처음 보이는 싱크볼
+- `hero`: 첫 화면에 처음 보이는 싱크볼 (`cutout`이 있어야 함)
 - `highlight`: 신제품·추천 구역
 - `compare`: 맨 아래 비교 구역 (`compare` 표가 있는 제품)
 
@@ -81,12 +82,20 @@ python3 -m http.server 8000
 
 ## 인쇄
 
-- **이 목록 인쇄**: 현재 검색·필터 결과를 A4로 인쇄
+- 제품 목록에서 **인쇄**: 현재 검색·필터 결과를 A4로 인쇄
 - 제품 상세에서 **인쇄**: 그 제품만 인쇄
 
 ## 목록 공유
 
-검색·필터 조건은 주소에 담깁니다. 예를 들어 한 브랜드만 고른 뒤 주소를 복사해 보내면 받는 사람도 같은 목록을 봅니다.
+검색·필터 조건은 주소에 담깁니다(`#products?category=sink`). 제품 하나는 `#제품id`로 바로 열립니다. 예를 들어 한 브랜드만 고른 뒤 주소를 복사해 보내면 받는 사람도 같은 목록을 봅니다.
+
+## 화면 구성
+
+| 화면 | 주소 | 내용 |
+| --- | --- | --- |
+| 홈 | `#` | 싱크볼 사이즈 찾기 → 제품군 → 추천 제품 → 설치 타입 → 비교 → 브랜드 |
+| 제품 목록 | `#products` | 검색·필터, 사진 보기와 규격표 보기 |
+| 상세 | `#제품id` | 사이즈, 사양, 도면, 같은 분류의 다른 제품 |
 
 ## 문제가 생기면
 

@@ -1,6 +1,6 @@
 {
   "company": { "name": "", "phone": "", "address": "", "hours": "" },
-  "home": { "hero": "HZ-Q8303BJ", "highlight": "FC-US500", "compare": "TMA551-TMA550" },
+  "home": { "hero": "HZ-E9001SF", "highlight": "FC-US500", "compare": "TMA551-TMA550" },
   "categories": [
     { "id": "sink", "name": "싱크볼" },
     { "id": "faucet", "name": "수전" },
@@ -21,6 +21,7 @@
       "width": 550,
       "install": ["under"],
       "photo": "images/HZ-Q5503SF.jpg",
+      "cutout": "images/cutout/HZ-Q5503SF.webp",
       "specs": [
         { "label": "타입", "value": "언더싱크" },
         { "label": "포장방식", "value": "박스 포장" },
@@ -46,6 +47,7 @@
       "width": 630,
       "install": ["under"],
       "photo": "images/HZ-Q6301SF.jpg",
+      "cutout": "images/cutout/HZ-Q6301SF.webp",
       "specs": [
         { "label": "타입", "value": "언더싱크" },
         { "label": "포장방식", "value": "박스 포장" },
@@ -70,6 +72,7 @@
       "width": 830,
       "install": ["under"],
       "photo": "images/HZ-Q8305SF.jpg",
+      "cutout": "images/cutout/HZ-Q8305SF.webp",
       "specs": [
         { "label": "타입", "value": "언더싱크" },
         { "label": "포장방식", "value": "박스포장" },
@@ -97,6 +100,7 @@
       "width": 830,
       "install": ["under"],
       "photo": "images/HZ-Q8302NC.jpg",
+      "cutout": "images/cutout/HZ-Q8302NC.webp",
       "features": ["블랙홀패드 적용 (소음감소 효과)"],
       "specs": [
         { "label": "타입", "value": "언더싱크" },
@@ -125,6 +129,7 @@
       "width": 950,
       "install": ["under"],
       "photo": "images/HZ-Q9501SF.jpg",
+      "cutout": "images/cutout/HZ-Q9501SF.webp",
       "specs": [
         { "label": "타입", "value": "언더싱크" },
         { "label": "포장방식", "value": "박스 포장" },
@@ -152,6 +157,7 @@
       "width": 830,
       "install": ["inset", "under"],
       "photo": "images/HZ-Q8303BJ.jpg",
+      "cutout": "images/cutout/HZ-Q8303BJ.webp",
       "features": ["나노코팅 적용 (EASY CLEAN)"],
       "specs": [
         { "label": "타입", "value": "인셋/언더싱크" },
@@ -181,6 +187,7 @@
       "width": 858,
       "install": ["inset"],
       "photo": "images/HZ-W8502SF.jpg",
+      "cutout": "images/cutout/HZ-W8502SF.webp",
       "specs": [
         { "label": "타입", "value": "인셋타입" },
         { "label": "포장방식", "value": "박스포장" },
@@ -210,6 +217,7 @@
       "width": 858,
       "install": ["inset"],
       "photo": "images/HZ-EW8503SF.jpg",
+      "cutout": "images/cutout/HZ-EW8503SF.webp",
       "features": ["나노코팅 적용 (EASY CLEAN)"],
       "specs": [
         { "label": "타입", "value": "인셋타입" },
@@ -240,6 +248,7 @@
       "width": 900,
       "install": ["under"],
       "photo": "images/HZ-E9001SF.jpg",
+      "cutout": "images/cutout/HZ-E9001SF.webp",
       "specs": [
         { "label": "타입", "value": "언더싱크" },
         { "label": "포장방식", "value": "박스포장" },
@@ -271,6 +280,7 @@
       "width": 980,
       "install": ["inset"],
       "photo": "images/HZ-EW9802SF.jpg",
+      "cutout": "images/cutout/HZ-EW9802SF.webp",
       "specs": [
         { "label": "타입", "value": "인셋싱크" },
         { "label": "포장방식", "value": "박스 포장" },
