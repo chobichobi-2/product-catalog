@@ -1,0 +1,45 @@
+/* A4 인쇄. 상세가 열려 있으면 그 제품만, 아니면 현재 필터 결과를 인쇄한다. */
+@page { size: A4 portrait; margin: 12mm; }
+:root { background: #fff; font-size: 10pt; }
+.btn, .filters, .count, .detail-bar { display: none !important; }
+.wrap { width: 100%; }
+.top { background: none; color: #000; border-bottom: 1.5pt solid #000; margin-bottom: 5mm; }
+.top-in { padding: 0 0 2mm; }
+.foot { padding: 4mm 0 0; }
+
+/* 목록: 2열, 한 장에 6개 */
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3mm; }
+.card { break-inside: avoid; border-radius: 0; }
+.card a { height: auto; }
+.card .photo { padding: 2mm; }
+.card .photo img { height: 23mm; }
+.card-body { padding: 1.5mm 3mm; }
+.print-only { display: block; }
+.specs:empty { display: none; }
+.card-wide { grid-column: 1 / -1; }
+.card-wide .print-only { padding: 0 3mm 3mm; }
+h2 { font-size: 12pt; }
+.prices { margin-top: 1mm; }
+.prices strong { font-size: 12pt; }
+.card .prices { display: flex; flex-wrap: wrap; gap: 0 5mm; }
+.card .price-label { flex-basis: auto; margin: 0; font-size: 8.5pt; }
+.specs { margin-top: 1.5mm; border-top-width: 1pt; }
+.specs div { grid-template-columns: 24mm minmax(0, 1fr); gap: 2mm; padding: .5mm 0; }
+.card .specs { margin-top: 1mm; font-size: 7.5pt; line-height: 1.25; }
+.compare { font-size: 8.5pt; }
+.compare th, .compare td { padding: 1mm; }
+.badge, .compare th { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+
+/* 상세: A4 한 장 */
+body.has-detail { overflow: visible; }
+body.has-detail > :not(dialog) { display: none; }
+dialog[open] { position: static; width: 100%; height: auto; max-height: none; margin: 0; overflow: visible; border-radius: 0; }
+dialog::backdrop { display: none; }
+.detail { padding: 0; }
+.detail-head { grid-template-columns: 1.2fr 1fr; gap: 6mm; padding: 0; align-items: center; }
+.detail-head .photo img { max-height: 60mm; }
+.detail h3 { margin: 4mm 0 1.5mm; }
+.detail section { break-inside: avoid; }
+.drawing img { max-height: 80mm; }
+.gallery img { height: 28mm; }
+.card .note { margin-top: .5mm; font-size: 7.5pt; }
