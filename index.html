@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제품 카탈로그</title>
+<meta name="description" content="싱크볼, 수전, 배수구, 인덕션, 바스케어 제품 카탈로그">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <h1><span id="company-name" hidden></span>제품 카탈로그</h1>
+    <button type="button" class="btn" data-print>인쇄</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <form id="filters" class="filters" role="search" aria-label="제품 찾기">
+    <input type="search" id="q" placeholder="모델명 검색 (예: Q8305)" aria-label="모델명 검색" autocomplete="off">
+    <div id="cats" class="chips" role="group" aria-label="분류"></div>
+    <div id="sink-filters" class="sink-filters">
+      <label>싱크볼 폭 <select id="f-width"></select></label>
+      <label>설치 타입
+        <select id="f-install">
+          <option value="">전체</option>
+          <option value="under">언더</option>
+          <option value="inset">인셋</option>
+        </select>
+      </label>
+    </div>
+  </form>
+  <p id="count" class="count" role="status"></p>
+  <ul id="list" class="grid"></ul>
+</main>
+
+<footer class="wrap foot"><dl id="company"></dl></footer>
+
+<dialog id="detail" aria-labelledby="detail-title"></dialog>
+
+<noscript>이 카탈로그를 보려면 자바스크립트를 켜 주세요.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
