@@ -34,6 +34,7 @@ function renderList() {
   $('#list-path').innerHTML = path([['홈', '#'], ['제품', cat && listLink()], ...(cat ? [[cat.name]] : [])]);
   document.querySelectorAll('#cats button').forEach((b) => b.setAttribute('aria-pressed', String(b.value === state.category)));
   document.querySelectorAll('.sink-only').forEach((el) => { el.hidden = Boolean(state.category && state.category !== 'sink'); });
+  $('#install').hidden = state.category !== 'sink'; // 설치 타입 설명은 싱크볼 목록에만
   if ($('#q').value !== state.q) $('#q').value = state.q;
   for (const k of ['brand', 'width', 'install', 'sort']) $(`#f-${k}`).value = state[k];
 }

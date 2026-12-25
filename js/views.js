@@ -31,9 +31,9 @@ function summary(p) {
 }
 
 const size = (p, label) => (p.sizes || []).find((s) => s.label === label)?.value;
-export const outer = (p) => size(p, '외관 사이즈');
-export const inner = (p) => size(p, '내부 사이즈');
-export const cutting = (p) => size(p, '커팅 사이즈') || size(p, '상판 따내기 사이즈');
+const outer = (p) => size(p, '외관 사이즈');
+const inner = (p) => size(p, '내부 사이즈');
+const cutting = (p) => size(p, '커팅 사이즈') || size(p, '상판 따내기 사이즈');
 
 // 규격표 보기. 값이 하나도 없는 열은 뺀다.
 export function specTable(products) {
