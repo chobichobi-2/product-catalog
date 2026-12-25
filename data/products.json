@@ -1,5 +1,6 @@
 {
   "company": { "name": "", "phone": "", "address": "", "hours": "" },
+  "home": { "hero": "HZ-Q8303BJ", "highlight": "FC-US500", "compare": "TMA551-TMA550" },
   "categories": [
     { "id": "sink", "name": "싱크볼" },
     { "id": "faucet", "name": "수전" },
@@ -11,6 +12,7 @@
     {
       "id": "HZ-Q5503SF",
       "category": "sink",
+      "brand": "하츠",
       "model": "HZ-Q5503SF",
       "name": "폰테 사각싱크볼 (550)",
       "prices": [
@@ -34,6 +36,7 @@
     {
       "id": "HZ-Q6301SF",
       "category": "sink",
+      "brand": "하츠",
       "model": "HZ-Q6301SF",
       "name": "폰테 사각싱크볼 (630)",
       "prices": [
@@ -58,6 +61,7 @@
     {
       "id": "HZ-Q8305SF",
       "category": "sink",
+      "brand": "하츠",
       "model": "HZ-Q8305SF",
       "name": "폰테 사각싱크볼 (830)",
       "prices": [
@@ -84,6 +88,7 @@
     {
       "id": "HZ-Q8302NC",
       "category": "sink",
+      "brand": "하츠",
       "model": "HZ-Q8302NC",
       "name": "사각싱크볼",
       "prices": [
@@ -111,6 +116,7 @@
     {
       "id": "HZ-Q9501SF",
       "category": "sink",
+      "brand": "하츠",
       "model": "HZ-Q9501SF",
       "name": "폰테 사각싱크볼 (950)",
       "prices": [
@@ -137,6 +143,7 @@
     {
       "id": "HZ-Q8303BJ",
       "category": "sink",
+      "brand": "하츠",
       "model": "HZ-Q8303BJ",
       "name": "블랙 사각 싱크볼",
       "prices": [
@@ -165,6 +172,7 @@
     {
       "id": "HZ-W8502SF",
       "category": "sink",
+      "brand": "하츠",
       "model": "HZ-W8502SF (엠보X)",
       "name": "폰테 사각싱크볼(리폼850)",
       "prices": [
@@ -193,6 +201,7 @@
     {
       "id": "HZ-EW8503SF",
       "category": "sink",
+      "brand": "하츠",
       "model": "HZ-EW8503SF (엠보O)",
       "name": "폰테 사각싱크볼(엠보리폼850)",
       "prices": [
@@ -222,6 +231,7 @@
     {
       "id": "HZ-E9001SF",
       "category": "sink",
+      "brand": "하츠",
       "model": "HZ-E9001SF",
       "name": "엠보타입 나노코팅 폰테싱크볼 900",
       "prices": [
@@ -252,6 +262,7 @@
     {
       "id": "HZ-EW9802SF",
       "category": "sink",
+      "brand": "하츠",
       "model": "HZ-EW9802SF",
       "name": "엠보타입 리폼사각 싱크볼(980폭)",
       "prices": [
@@ -281,6 +292,7 @@
     {
       "id": "FC-TS100",
       "category": "faucet",
+      "brand": "",
       "model": "FC-TS100",
       "name": "폭포수 수전",
       "prices": [
@@ -294,12 +306,16 @@
     {
       "id": "FC-TS200",
       "category": "faucet",
+      "brand": "",
       "model": "FC-TS200",
       "name": "폭포수 4way수전",
       "prices": [
         { "amount": 61000 }
       ],
       "photo": "images/FC-TS200.jpg",
+      "gallery": [
+        { "src": "images/FC-TS200-scene.jpg", "caption": "설치 모습" }
+      ],
       "drawings": [
         { "src": "images/FC-TS200-drawing.png", "caption": "도면 치수: 암 길이 200, 토수구~중심 214, 토수구 높이 272, 전체 높이 350, 몸통 높이 225" }
       ]
@@ -307,6 +323,7 @@
     {
       "id": "FC-US500",
       "category": "faucet",
+      "brand": "",
       "model": "FC-US500",
       "name": "고급 와이드 폭포",
       "badge": "NEW",
@@ -321,6 +338,7 @@
     {
       "id": "DRAIN-STS",
       "category": "drain",
+      "brand": "",
       "model": "스텐배수구",
       "name": "스텐배수구",
       "prices": [
@@ -334,6 +352,7 @@
     {
       "id": "DRAIN-STD",
       "category": "drain",
+      "brand": "",
       "model": "일반배수구",
       "name": "일반배수구",
       "prices": [
@@ -344,6 +363,7 @@
     {
       "id": "DRAIN-COVER",
       "category": "drain",
+      "brand": "하츠",
       "model": "스텐배수구 덮개",
       "name": "스텐배수구 덮개",
       "prices": [
@@ -354,6 +374,7 @@
     {
       "id": "EIC-30HBR251",
       "category": "induction",
+      "brand": "하츠",
       "model": "EIC-30HBR251",
       "name": "베로 인덕션",
       "prices": [
@@ -379,6 +400,7 @@
     {
       "id": "TMA551-TMA550",
       "category": "bathcare",
+      "brand": "경동나비엔",
       "model": "TMA551/TMA550-012F/FD",
       "name": "경동나비엔 바스케어",
       "prices": [
