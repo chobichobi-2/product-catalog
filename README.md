@@ -75,7 +75,7 @@ python3 -m http.server 8000
 
 ## 홈 화면에 설치
 
-공개된 주소를 휴대폰으로 열어 설치합니다. 아이폰은 Safari에서 공유 → 홈 화면에 추가, 안드로이드는 Chrome 메뉴 → 홈 화면에 추가. QR에는 주소 뒤에 `?install`을 붙입니다. 그 주소로 들어오면 설치 안내가 뜨고, 안드로이드 Chrome에서는 버튼으로 바로 설치됩니다. 상호가 정해지면 `manifest.webmanifest`의 `name`, `short_name`과 `index.html`의 `apple-mobile-web-app-title`도 바꿉니다.
+공개된 주소를 휴대폰으로 열어 설치합니다. 아이폰은 Safari에서 공유 → 홈 화면에 추가, 안드로이드는 Chrome 메뉴 → 홈 화면에 추가. 주소 뒤에 `?install`을 붙여 보내면 누르는 순서를 큰 글씨로 보여 줍니다. 안드로이드 Chrome에서는 버튼으로 바로 설치되고, 카카오톡 안에서 열면 Safari·인터넷으로 넘겨 줍니다. 상호가 정해지면 `manifest.webmanifest`의 `name`, `short_name`과 `index.html`의 `apple-mobile-web-app-title`도 바꿉니다.
 
 ## 상호·연락처
 

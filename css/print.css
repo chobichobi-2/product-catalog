@@ -1,7 +1,7 @@
 /* A4 인쇄. 상세 화면이면 그 제품만, 아니면 현재 필터 결과를 인쇄한다. */
 @page { size: A4 portrait; margin: 12mm; }
 :root { background: #fff; font-size: 10pt; }
-.home, .install-bar, #sink-guide, .group, .path, .related, .skip, .nav, .top-search, .tools, .table-box, .foot-links, .call, .link, .btn, .btn-main, .filters, .result, .detail-bar, .summary { display: none !important; }
+.home, .guide, .guide-again, #sink-guide, .group, .path, .related, .skip, .nav, .top-search, .tools, .table-box, .foot-links, .call, .link, .btn, .btn-main, .filters, .result, .detail-bar, .summary { display: none !important; }
 .wrap { width: 100%; }
 .block { padding: 0; }
 .block-head { display: block; margin-bottom: 3mm; padding: 0; border: 0; }

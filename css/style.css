@@ -169,13 +169,25 @@ a.link { display: inline-flex; align-items: center; }
 .foot-links h3 { margin-bottom: 6px; font-size: .925rem; font-weight: 400; }
 .foot-links a { display: flex; align-items: center; min-height: 40px; text-decoration: none; }
 
-/* 설치 안내(QR로 들어왔을 때) */
-.install-bar { position: fixed; inset: auto 0 0; z-index: 6; display: flex; align-items: center; gap: 12px; padding: 14px 12px calc(14px + env(safe-area-inset-bottom)) 20px; background: var(--dark); color: #fff; box-shadow: 0 -1px 0 var(--dark-line); }
-.install-bar p { flex: 1; min-width: 0; }
-.install-bar strong, .install-bar span { display: block; }
-.install-bar span { color: #c5cbce; font-size: .95rem; }
-.install-bar .btn-main { border: 0; background: #fff; color: var(--ink); }
-.install-close { width: 44px; height: 44px; padding: 0; border: 0; background: none; color: #fff; }
+/* 홈 화면 추가 안내(?install로 들어왔을 때). 어른들이 보기 쉽게 크게 쓴다 */
+.guide { width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 28px 24px calc(20px + env(safe-area-inset-bottom)); border: 0; background: #fff; color: var(--ink); overflow-y: auto; }
+.guide[open] { display: flex; flex-direction: column; }
+.guide > * { width: 100%; max-width: 480px; margin-inline: auto; }
+.guide h2 { font-size: 2rem; }
+.guide h2:focus { outline: none; }
+.guide-body { margin-block: 20px auto; }
+.guide ol { margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+.guide li { display: grid; grid-template-columns: 76px 1fr; gap: 18px; align-items: center; padding-block: 18px; border-bottom: 1px solid var(--line); font-size: 1.45rem; line-height: 1.35; }
+.guide li > svg, .guide-add { width: 76px; height: 76px; padding: 18px; border-radius: 16px; background: var(--stage); color: var(--accent); }
+.guide svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.guide-add { display: grid; place-items: center; padding: 0; font-size: 1.5rem; font-weight: 700; }
+.guide b { font-weight: 700; color: var(--accent); }
+.guide small { display: block; margin-top: 4px; color: var(--sub); font-size: 1.1rem; }
+.guide small svg { display: inline-block; width: 30px; height: 30px; padding: 4px; border-radius: 50%; background: var(--stage); color: var(--ink); vertical-align: middle; }
+.guide-lead { font-size: 1.5rem; line-height: 1.5; }
+.guide-main { display: grid; place-items: center; width: 100%; min-height: 84px; margin-top: 28px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font-size: 1.8rem; font-weight: 700; text-decoration: none; }
+.guide-close { min-height: 60px; margin-top: 20px; border: 1px solid #8d9498; border-radius: 8px; background: #fff; font-size: 1.25rem; }
+.guide-again { position: fixed; inset: auto 16px calc(16px + env(safe-area-inset-bottom)); z-index: 6; min-height: 64px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font-size: 1.35rem; font-weight: 700; box-shadow: 0 6px 20px rgb(0 0 0 / .25); }
 
 /* 상세 */
 .detail-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
