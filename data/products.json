@@ -165,7 +165,7 @@
     {
       "id": "HZ-W8502SF",
       "category": "sink",
-      "model": "HZ-W8502SF",
+      "model": "HZ-W8502SF (엠보X)",
       "name": "폰테 사각싱크볼(리폼850)",
       "prices": [
         { "amount": 220000 }
@@ -173,7 +173,6 @@
       "width": 858,
       "install": ["inset"],
       "photo": "images/HZ-W8502SF.jpg",
-      "features": ["엠보X"],
       "specs": [
         { "label": "타입", "value": "인셋타입" },
         { "label": "포장방식", "value": "박스포장" },
@@ -194,7 +193,7 @@
     {
       "id": "HZ-EW8503SF",
       "category": "sink",
-      "model": "HZ-EW8503SF",
+      "model": "HZ-EW8503SF (엠보O)",
       "name": "폰테 사각싱크볼(엠보리폼850)",
       "prices": [
         { "amount": 220000 }
@@ -202,7 +201,7 @@
       "width": 858,
       "install": ["inset"],
       "photo": "images/HZ-EW8503SF.jpg",
-      "features": ["엠보O", "나노코팅 적용 (EASY CLEAN)"],
+      "features": ["나노코팅 적용 (EASY CLEAN)"],
       "specs": [
         { "label": "타입", "value": "인셋타입" },
         { "label": "포장방식", "value": "박스포장" },
