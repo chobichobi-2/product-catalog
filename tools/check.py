@@ -18,7 +18,6 @@ products = data["products"]
 categories = {c["id"] for c in data["categories"]}
 ids = Counter(p.get("id") for p in products)
 errors += [f"id가 겹침: {i}" for i, n in ids.items() if n > 1]
-errors += [f"home.{k}: 없는 제품 id ({v})" for k, v in data.get("home", {}).items() if v and v not in ids]
 
 for p in products:
     name = p.get("id") or p.get("model") or "(id 없음)"
@@ -33,7 +32,7 @@ for p in products:
     images = [p.get("photo"), p.get("cutout")] + [g.get("src") for k in ("gallery", "drawings") for g in p.get(k, [])]
     errors += [f"{name}: 이미지 파일이 없음 ({i})" for i in images if i and not (ROOT / i).is_file()]
     if p.get("width") and not p.get("cutout"):
-        errors.append(f"{name}: cutout이 없어 첫 화면 사이즈 찾기에 나오지 않음 (tools/cutout.py 참고)")
+        errors.append(f"{name}: cutout이 없어 싱크볼 폭 비교에 나오지 않음 (tools/cutout.py 참고)")
     outer = next((s["value"] for s in p.get("sizes", []) if s["label"] == "외관 사이즈"), "")
     first = re.search(r"\d+", outer)
     if p.get("width") and first and int(first[0]) != p["width"]:

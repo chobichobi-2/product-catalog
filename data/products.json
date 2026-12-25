@@ -1,6 +1,5 @@
 {
   "company": { "name": "", "phone": "", "address": "", "hours": "" },
-  "home": { "hero": "HZ-E9001SF", "highlight": "" },
   "categories": [
     { "id": "sink", "name": "싱크볼" },
     { "id": "faucet", "name": "수전" },

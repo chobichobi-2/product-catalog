@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""싱크볼 사진(흰 배경)에서 첫 화면용 투명 배경 이미지를 만든다.
+"""싱크볼 사진(흰 배경)에서 폭 비교용 투명 배경 이미지를 만든다.
 
 사용: python3 tools/cutout.py            (products.json의 cutout 항목 전부)
 필요: pip install pillow numpy opencv-python-headless

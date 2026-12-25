@@ -25,11 +25,7 @@
 
 <main id="main" tabindex="-1">
   <!-- 화면은 셋이다: 홈(.home), 목록(#catalog), 상세(#detail). body의 data-screen에 따라 하나만 보인다 -->
-  <!-- 홈 구역의 내용은 js/home.js가 products.json으로 채운다 -->
-  <section id="finder" class="finder home"></section>
-  <section id="categories" class="wrap block home"></section>
-  <section id="highlight" class="home"></section>
-
+  <section id="home" class="home"></section>
 
   <section id="catalog" class="wrap screen" aria-labelledby="products-title">
     <nav id="list-path" class="path" aria-label="현재 위치"></nav>
@@ -71,7 +67,10 @@
         <div id="table" class="table-box" tabindex="0" role="region" aria-label="제품 규격표" hidden></div>
       </div>
     </div>
-  <section id="install" class="install" aria-labelledby="install-title" hidden>
+  <!-- 싱크볼 목록에서만 보인다 -->
+    <div id="sink-guide" hidden>
+    <section id="finder" class="finder" aria-label="싱크볼 폭 비교"></section>
+    <section id="install" class="install" aria-labelledby="install-title">
       <h2 id="install-title">설치 타입</h2>
       <article>
         <svg viewBox="0 0 320 130" role="img" aria-label="언더싱크 단면: 상판 아래에 싱크볼이 붙은 모습">
@@ -90,6 +89,7 @@
         <a class="link" href="#products?category=sink&amp;install=inset">인셋 제품 보기</a>
       </article>
   </section>
+    </div>
   </section>
 
   <section id="detail" class="wrap screen"></section>

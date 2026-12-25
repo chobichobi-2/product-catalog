@@ -11,7 +11,7 @@
 | `source/` | 원본 이미지 (수정하지 않음) |
 | `index.html` | 화면 뼈대 |
 | `css/style.css`, `css/print.css` | 화면 / A4 인쇄 모양 |
-| `js/app.js`, `js/home.js`, `js/views.js`, `js/filter.js` | 화면 전환·동작 / 홈 구역 / 목록·상세 / 검색·필터 규칙 |
+| `js/app.js`, `js/home.js`, `js/views.js`, `js/filter.js` | 화면 전환·동작 / 홈·싱크볼 폭 비교 / 목록·상세 / 검색·필터 규칙 |
 | `fonts/`, `css/fonts.css` | Pretendard 글꼴 (OFL 라이선스) |
 | `tools/check.py`, `tools/cutout.py` | `products.json` 검사 / 싱크볼 투명 배경 이미지 만들기 |
 | `docs/확인필요.md` | 원본에서 불명확한 값 목록 |
@@ -41,7 +41,7 @@ python3 -m http.server 8000
 
 ## 제품 추가
 
-1. 사진을 `images/모델명.jpg`로 넣습니다. 배경은 흰색이어야 합니다(화면에서 바탕색과 자연스럽게 섞입니다). 싱크볼은 좌우 여백을 싱크볼 폭의 3%로 맞춰야 첫 화면의 크기 비율이 맞습니다.
+1. 사진을 `images/모델명.jpg`로 넣습니다. 배경은 흰색이어야 합니다(화면에서 바탕색과 자연스럽게 섞입니다). 싱크볼은 좌우 여백을 싱크볼 폭의 3%로 맞춰야 폭 비교의 크기 비율이 맞습니다.
 2. `products.json`의 `products`에서 비슷한 제품의 `{ ... }` 블록을 복사해 붙이고 값을 바꿉니다. 블록 사이에는 쉼표가 있어야 합니다. 목록은 파일에 적힌 순서대로 나옵니다.
 3. `python3 tools/check.py`를 실행해 "이상 없음"을 확인합니다. 겹친 id, 빠진 사진, 잘못 적은 가격을 찾아 줍니다.
 
@@ -58,7 +58,7 @@ python3 -m http.server 8000
 | `badge` | 사진 위 표시. 예: `"NEW"` |
 | `features`, `notes` | 특징 목록, ※ 안내 문구 |
 | `specs`, `sizes` | 사양·사이즈 표의 `label`(항목)과 `value`(값) |
-| `cutout` | 싱크볼 첫 화면용 투명 배경 이미지 `images/cutout/모델명.webp`. 항목을 적고 `python3 tools/cutout.py`를 실행하면 사진에서 만들어짐 |
+| `cutout` | 싱크볼 폭 비교용 투명 배경 이미지 `images/cutout/모델명.webp`. 항목을 적고 `python3 tools/cutout.py`를 실행하면 사진에서 만들어짐 |
 | `drawings`, `gallery` | 도면, 구성품 사진 (`src`, `caption`) |
 | `compare` | 모델 비교표. `values`가 1개면 모든 모델 공통으로 칸을 합침 |
 
@@ -68,12 +68,9 @@ python3 -m http.server 8000
 
 `categories`에 `{ "id": "hood", "name": "후드" }`처럼 한 줄을 넣고, 제품의 `category`에 그 `id`를 적습니다. 제품이 하나도 없는 분류는 화면에 나오지 않습니다.
 
-## 홈 화면 제품 바꾸기
+## 홈 화면
 
-`home`에 제품 `id`를 적습니다. `highlight`는 비우면 그 구역이 사라집니다.
-
-- `hero`: 첫 화면에 처음 보이는 싱크볼 (`cutout`이 있어야 함)
-- `highlight`: 신제품·추천 구역
+모든 제품군이 같은 크기로 나옵니다. 제품군 순서는 `categories`에 적힌 순서이고, 사진은 그 분류에서 맨 먼저 적힌 제품입니다. 다른 사진을 쓰려면 원하는 제품의 블록을 그 분류의 맨 앞으로 옮깁니다.
 
 ## 상호·연락처
 
@@ -92,8 +89,8 @@ python3 -m http.server 8000
 
 | 화면 | 주소 | 내용 |
 | --- | --- | --- |
-| 홈 | `#` | 싱크볼 사이즈 찾기 → 제품군 (→ 추천 제품, `highlight`를 적었을 때만) |
-| 제품 목록 | `#products` | 검색·필터, 사진 보기와 규격표 보기. 싱크볼 목록 아래에 설치 타입 설명 |
+| 홈 | `#` | 제품군, 모델 검색 |
+| 제품 목록 | `#products` | 검색·필터, 사진 보기와 규격표 보기. 싱크볼 목록 아래에 폭 비교와 설치 타입 설명 |
 | 상세 | `#제품id` | 사이즈, 사양, 도면, 같은 분류의 다른 제품 |
 
 ## 문제가 생기면

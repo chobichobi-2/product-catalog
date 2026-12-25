@@ -50,13 +50,28 @@ main { min-height: 70vh; }
 .top-search svg { width: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; }
 .top .call { min-height: 44px; margin-left: -12px; padding-inline: 18px; }
 
-/* 첫 화면: 사이즈 찾기 */
-.finder { background: radial-gradient(60% 70% at 62% 42%, #43494d, var(--dark) 100%); color: #fff; }
-.finder :focus-visible, .foot :focus-visible { outline-color: #8cc4ff; }
-.finder-in { display: grid; grid-template-columns: minmax(0, 1fr); padding-block: 40px 0; }
-.finder h1 { font-size: clamp(1.95rem, 1.3rem + 2.6vw, 3.4rem); line-height: 1.2; letter-spacing: -.04em; }
+/* 홈: 모든 제품군을 같은 크기로 */
+#home { padding-bottom: 56px; }
+.home-top { padding-block: 36px; background: radial-gradient(70% 120% at 60% 30%, #43494d, var(--dark) 100%); color: #fff; }
+.home-top :focus-visible, .finder :focus-visible, .foot :focus-visible { outline-color: #8cc4ff; }
+.home-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.home-head h1 { font-size: clamp(1.95rem, 1.4rem + 2vw, 3rem); letter-spacing: -.04em; }
+.home-head form { display: flex; }
+.home-head input { flex: 1; min-width: 0; min-height: 48px; padding: 0 14px; border: 0; border-radius: 2px 0 0 2px; background: #fff; color: var(--ink); font-size: 1rem; }
+.home-head .btn-main { border: 0; border-left: 1px solid var(--line); border-radius: 0 2px 2px 0; background: #fff; color: var(--ink); }
+a.link { display: inline-flex; align-items: center; }
+/* 휴대폰은 같은 높이의 한 줄 목록, 태블릿부터 가로로 나란히 */
+.tiles { margin-block: 8px 20px; }
+.tile { display: grid; grid-template-columns: 88px 1fr auto; align-items: center; gap: 16px; padding-block: 12px; border-bottom: 1px solid var(--line); text-decoration: none; }
+.tile-photo { display: block; padding: 9px; background: var(--stage); overflow: hidden; }
+.tile img { width: 100%; aspect-ratio: 1; object-fit: contain; mix-blend-mode: multiply; transition: transform .4s; }
+.tile strong { font-size: 1.2rem; font-weight: 600; }
+.tile small { margin-left: 6px; color: var(--sub); font-size: .925rem; font-weight: 400; }
+.tile-info { color: var(--sub); font-size: .95rem; }
+
+/* 싱크볼 폭 비교 */
+.finder { display: grid; grid-template-columns: minmax(0, 1fr); margin-top: var(--gap); padding: 32px 24px 0; background: radial-gradient(60% 70% at 62% 42%, #43494d, var(--dark) 100%); color: #fff; }
 .finder-text > p { margin-top: 14px; color: #c5cbce; }
-.finder-text .link { display: inline-flex; align-items: center; margin-top: 12px; }
 .models:empty { display: none; }
 .models { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 16px; }
 .models button { min-height: 44px; padding: 0; border: 0; border-bottom: 1px solid transparent; border-radius: 0; background: none; color: var(--dark-sub); }
@@ -79,35 +94,6 @@ main { min-height: 70vh; }
 .picked .prices { margin: 0; }
 .picked .btn-main { background: #fff; color: var(--ink); }
 .picked-buy { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-
-/* 제품군 */
-.home-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-a.link { display: inline-flex; align-items: center; }
-/* 휴대폰은 같은 높이의 한 줄 목록, 태블릿부터 가로로 나란히 */
-.tiles { margin-top: 16px; border-top: 1px solid var(--line); }
-.tile { display: grid; grid-template-columns: 88px 1fr auto; align-items: center; gap: 16px; padding-block: 12px; border-bottom: 1px solid var(--line); text-decoration: none; }
-.tile-photo { display: block; padding: 10px; background: var(--stage); overflow: hidden; }
-.tile img { width: 100%; aspect-ratio: 1; object-fit: contain; mix-blend-mode: multiply; transition: transform .4s; }
-.tile strong { font-size: 1.15rem; font-weight: 600; }
-.tile small { margin-left: 6px; color: var(--sub); font-size: .925rem; font-weight: 400; }
-.tile-info { color: var(--sub); font-size: .95rem; }
-@media (min-width: 600px) {
-  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 32px 16px; margin-top: 24px; border: 0; }
-  .tile { display: block; padding: 0; border: 0; }
-  .tile-photo { padding: 14%; margin-bottom: 14px; }
-  .tile strong, .tile-info { display: block; }
-}
-
-/* 추천 제품 */
-.feature { display: grid; grid-template-columns: minmax(0, 1fr); margin-bottom: var(--gap); background: var(--stage); align-items: center; }
-.feature-text { padding: 32px 24px 0; }
-.feature-photo { padding: 24px; }
-.feature .model { margin-top: 6px; color: var(--sub); }
-.feature-text h2 { margin-top: 16px; }
-.feature .prices { margin-top: 20px; }
-.feature .prices strong, .detail .prices strong { font-size: 1.6rem; }
-.feature .btn-main { margin-top: 24px; }
-.feature-photo img { height: clamp(300px, 36vw, 500px); margin: auto; mix-blend-mode: multiply; }
 
 /* 검색·필터 */
 .block-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--ink); }
@@ -240,12 +226,20 @@ figcaption { margin-top: 6px; color: var(--sub); font-size: .925rem; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .selects { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+@media (min-width: 600px) {
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 32px 16px; margin-block: -110px 28px; }
+  .home-top { padding-bottom: 142px; } /* 제품 사진이 어두운 띠에 걸치게 한다 */
+  .tile { display: block; padding: 0; border: 0; }
+  .tile-photo { display: grid; align-items: center; aspect-ratio: 3 / 4; padding: 10%; margin-bottom: 16px; }
+  .tile strong, .tile-info { display: block; }
+  .home-head { grid-template-columns: 1fr minmax(0, 360px); align-items: end; }
+}
 @media (min-width: 800px) {
-  .tiles { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+  #home { padding-bottom: 88px; }
+  .home-top { padding-block: 72px 204px; }
+  .tiles { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-top: -160px; }
   .picked { grid-template-columns: 1fr auto; align-items: center; padding-block: 28px 36px; }
   .picked-buy { gap: 28px; }
-  .feature { grid-template-columns: 1fr 1fr; }
-  .feature-text { padding: 48px clamp(32px, 6vw, 96px); }
   .install { grid-template-columns: 1fr 1fr; gap: 28px 40px; }
   .install h2 { grid-column: 1 / -1; }
   .foot-in { grid-template-columns: 1fr 1.6fr; }
@@ -255,10 +249,10 @@ figcaption { margin-top: 6px; color: var(--sub); font-size: .925rem; }
   .related .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 }
 @media (min-width: 1000px) {
-  .finder-in { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); padding-top: 56px; }
-  .finder-in > .widths, .finder-in > .picked { grid-column: 1 / -1; }
-  .finder-text { align-self: center; }
-  .stage { aspect-ratio: auto; height: clamp(340px, 34vw, 480px); padding-block: 0 28px; }
+  .finder { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); padding: 40px 40px 0; }
+  .finder > .widths, .finder > .picked { grid-column: 1 / -1; }
+  .finder-text { align-self: start; }
+  .stage { aspect-ratio: auto; height: clamp(320px, 30vw, 420px); padding-block: 0 28px; }
   .catalog { grid-template-columns: 210px minmax(0, 1fr); }
   .filters { position: sticky; top: calc(var(--head) + 24px); align-self: start; gap: 24px; }
   .cats { display: grid; gap: 0; overflow: visible; }

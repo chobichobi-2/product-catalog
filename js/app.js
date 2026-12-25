@@ -1,5 +1,5 @@
 import { esc, card, groupedCards, detail, companyRows, specTable, listLink, path } from './views.js';
-import { renderHome } from './home.js';
+import { renderHome, renderFinder } from './home.js';
 import { EMPTY, applyFilter, widthBands, brandsOf, relatedTo } from './filter.js';
 
 const $ = (s) => document.querySelector(s);
@@ -34,7 +34,7 @@ function renderList() {
   $('#list-path').innerHTML = path([['홈', '#'], ['제품', cat && listLink()], ...(cat ? [[cat.name]] : [])]);
   document.querySelectorAll('#cats button').forEach((b) => b.setAttribute('aria-pressed', String(b.value === state.category)));
   document.querySelectorAll('.sink-only').forEach((el) => { el.hidden = Boolean(state.category && state.category !== 'sink'); });
-  $('#install').hidden = state.category !== 'sink'; // 설치 타입 설명은 싱크볼 목록에만
+  $('#sink-guide').hidden = state.category !== 'sink'; // 폭 비교와 설치 타입 설명
   if ($('#q').value !== state.q) $('#q').value = state.q;
   for (const k of ['brand', 'width', 'install', 'sort']) $(`#f-${k}`).value = state[k];
 }
@@ -122,6 +122,12 @@ function route() {
 function setupEvents() {
   history.scrollRestoration = 'manual';
   addEventListener('hashchange', route);
+  $('#home-search').addEventListener('submit', (e) => {
+    e.preventDefault();
+    places.set(shown, scrollY);
+    clicked = true;
+    location.hash = listLink({ q: e.target.q.value.trim() });
+  });
   document.addEventListener('click', (e) => {
     if (e.target.closest('[data-print]')) { print(); return; }
     const a = e.target.closest('a[href^="#"]');
@@ -147,6 +153,7 @@ try {
   setupFilters();
   renderCompany(data.company);
   renderHome(data);
+  renderFinder(data);
   renderList();
   setupEvents();
   route();
