@@ -1,0 +1,412 @@
+{
+  "company": { "name": "", "phone": "", "address": "", "hours": "" },
+  "categories": [
+    { "id": "sink", "name": "싱크볼" },
+    { "id": "faucet", "name": "수전" },
+    { "id": "drain", "name": "배수구" },
+    { "id": "induction", "name": "인덕션" },
+    { "id": "bathcare", "name": "바스케어" }
+  ],
+  "products": [
+    {
+      "id": "HZ-Q5503SF",
+      "category": "sink",
+      "model": "HZ-Q5503SF",
+      "name": "폰테 사각싱크볼 (550)",
+      "prices": [
+        { "amount": 120000 }
+      ],
+      "width": 550,
+      "install": ["under"],
+      "photo": "images/HZ-Q5503SF.jpg",
+      "specs": [
+        { "label": "타입", "value": "언더싱크" },
+        { "label": "포장방식", "value": "박스 포장" },
+        { "label": "재질(색상)", "value": "스테인레스 스틸 (STS304)" },
+        { "label": "구성품", "value": "사각볼 단일구성" }
+      ],
+      "sizes": [
+        { "label": "외관 사이즈", "value": "W550×D450×H228mm" },
+        { "label": "내부 사이즈", "value": "W500×D400mm" },
+        { "label": "커팅 사이즈", "value": "W506×D406×R13mm" }
+      ]
+    },
+    {
+      "id": "HZ-Q6301SF",
+      "category": "sink",
+      "model": "HZ-Q6301SF",
+      "name": "폰테 사각싱크볼 (630)",
+      "prices": [
+        { "amount": 125000 },
+        { "label": "엠보타입", "amount": 245000 }
+      ],
+      "width": 630,
+      "install": ["under"],
+      "photo": "images/HZ-Q6301SF.jpg",
+      "specs": [
+        { "label": "타입", "value": "언더싱크" },
+        { "label": "포장방식", "value": "박스 포장" },
+        { "label": "재질(색상)", "value": "스테인레스 스틸 (STS304)" },
+        { "label": "구성품", "value": "사각볼 단일구성" }
+      ],
+      "sizes": [
+        { "label": "외관 사이즈", "value": "W630×D450×H228mm" },
+        { "label": "내부 사이즈", "value": "W580×D400mm" },
+        { "label": "커팅 사이즈", "value": "W586×D406×R13mm" }
+      ]
+    },
+    {
+      "id": "HZ-Q8305SF",
+      "category": "sink",
+      "model": "HZ-Q8305SF",
+      "name": "폰테 사각싱크볼 (830)",
+      "prices": [
+        { "amount": 125000 }
+      ],
+      "width": 830,
+      "install": ["under"],
+      "photo": "images/HZ-Q8305SF.jpg",
+      "specs": [
+        { "label": "타입", "value": "언더싱크" },
+        { "label": "포장방식", "value": "박스포장" },
+        { "label": "재질(색상)", "value": "스테인레스 스틸 (STS304)" },
+        { "label": "구성품", "value": "와이어바스켓" }
+      ],
+      "sizes": [
+        { "label": "외관 사이즈", "value": "W830×D450×H228mm" },
+        { "label": "내부 사이즈", "value": "W780×D400mm" },
+        { "label": "커팅 사이즈", "value": "W786×D406×R13mm" }
+      ],
+      "gallery": [
+        { "src": "images/HZ-Q8305SF-basket.jpg", "caption": "와이어바스켓" }
+      ]
+    },
+    {
+      "id": "HZ-Q8302NC",
+      "category": "sink",
+      "model": "HZ-Q8302NC",
+      "name": "사각싱크볼",
+      "prices": [
+        { "amount": 160000 }
+      ],
+      "width": 830,
+      "install": ["under"],
+      "photo": "images/HZ-Q8302NC.jpg",
+      "features": ["블랙홀패드 적용 (소음감소 효과)"],
+      "specs": [
+        { "label": "타입", "value": "언더싱크" },
+        { "label": "포장방식", "value": "박스포장" },
+        { "label": "재질(색상)", "value": "스테인레스 스틸 (STS304)" },
+        { "label": "구성품", "value": "도마, 배수구, 스텐덮개" }
+      ],
+      "sizes": [
+        { "label": "외관 사이즈", "value": "W830×D450" },
+        { "label": "내부 사이즈", "value": "W780×D400×H228mm" },
+        { "label": "커팅 사이즈", "value": "W786×D406×R13mm" }
+      ],
+      "gallery": [
+        { "src": "images/HZ-Q8302NC-board.jpg", "caption": "도마" }
+      ]
+    },
+    {
+      "id": "HZ-Q9501SF",
+      "category": "sink",
+      "model": "HZ-Q9501SF",
+      "name": "폰테 사각싱크볼 (950)",
+      "prices": [
+        { "amount": 170000 }
+      ],
+      "width": 950,
+      "install": ["under"],
+      "photo": "images/HZ-Q9501SF.jpg",
+      "specs": [
+        { "label": "타입", "value": "언더싱크" },
+        { "label": "포장방식", "value": "박스 포장" },
+        { "label": "재질(색상)", "value": "스테인레스 스틸 (STS304)" },
+        { "label": "구성품", "value": "와이어바스켓" }
+      ],
+      "sizes": [
+        { "label": "외관 사이즈", "value": "W950×D450×H228mm" },
+        { "label": "내부 사이즈", "value": "W900×D400mm" },
+        { "label": "커팅 사이즈", "value": "W906×D406×R13mm" }
+      ],
+      "gallery": [
+        { "src": "images/HZ-Q9501SF-basket.jpg", "caption": "와이어바스켓" }
+      ]
+    },
+    {
+      "id": "HZ-Q8303BJ",
+      "category": "sink",
+      "model": "HZ-Q8303BJ",
+      "name": "블랙 사각 싱크볼",
+      "prices": [
+        { "amount": 290000 }
+      ],
+      "width": 830,
+      "install": ["inset", "under"],
+      "photo": "images/HZ-Q8303BJ.jpg",
+      "features": ["나노코팅 적용 (EASY CLEAN)"],
+      "specs": [
+        { "label": "타입", "value": "인셋/언더싱크" },
+        { "label": "포장방식", "value": "박스포장" },
+        { "label": "재질(색상)", "value": "스테인레스 스틸 (STS304), PVD나노코팅" },
+        { "label": "구성품", "value": "와이어바스켓, 수세미바스켓, 스텐덮개, 배수구" }
+      ],
+      "sizes": [
+        { "label": "외관 사이즈", "value": "W830×D450×H228mm" },
+        { "label": "내부 사이즈", "value": "W780×D400mm" },
+        { "label": "커팅 사이즈", "value": "W786×D406×R13mm" }
+      ],
+      "gallery": [
+        { "src": "images/HZ-Q8303BJ-basket.jpg", "caption": "와이어바스켓" },
+        { "src": "images/HZ-Q8303BJ-sponge.jpg", "caption": "수세미바스켓" }
+      ]
+    },
+    {
+      "id": "HZ-W8502SF",
+      "category": "sink",
+      "model": "HZ-W8502SF",
+      "name": "폰테 사각싱크볼(리폼850)",
+      "prices": [
+        { "amount": 220000 }
+      ],
+      "width": 858,
+      "install": ["inset"],
+      "photo": "images/HZ-W8502SF.jpg",
+      "features": ["엠보X"],
+      "specs": [
+        { "label": "타입", "value": "인셋타입" },
+        { "label": "포장방식", "value": "박스포장" },
+        { "label": "재질(색상)", "value": "스테인레스 스틸 (STS304)" },
+        { "label": "구성품", "value": "와이어바스켓, 수세미바스켓" }
+      ],
+      "sizes": [
+        { "label": "외관 사이즈", "value": "W858×D518" },
+        { "label": "내부 사이즈", "value": "W794×D401×H230mm" },
+        { "label": "커팅 사이즈", "value": "W838×D490×R13mm" }
+      ],
+      "notes": ["스테인레스 덮개 별도"],
+      "gallery": [
+        { "src": "images/HZ-W8502SF-basket.jpg", "caption": "와이어바스켓" },
+        { "src": "images/HZ-W8502SF-sponge.jpg", "caption": "수세미바스켓" }
+      ]
+    },
+    {
+      "id": "HZ-EW8503SF",
+      "category": "sink",
+      "model": "HZ-EW8503SF",
+      "name": "폰테 사각싱크볼(엠보리폼850)",
+      "prices": [
+        { "amount": 220000 }
+      ],
+      "width": 858,
+      "install": ["inset"],
+      "photo": "images/HZ-EW8503SF.jpg",
+      "features": ["엠보O", "나노코팅 적용 (EASY CLEAN)"],
+      "specs": [
+        { "label": "타입", "value": "인셋타입" },
+        { "label": "포장방식", "value": "박스포장" },
+        { "label": "재질(색상)", "value": "스테인레스 스틸 (STS304)" },
+        { "label": "구성품", "value": "와이어바스켓, 수세미바스켓, 스테인레스 덮개(엠보)" }
+      ],
+      "sizes": [
+        { "label": "외관 사이즈", "value": "W858×D518" },
+        { "label": "내부 사이즈", "value": "W794×D401×H230mm" },
+        { "label": "커팅 사이즈", "value": "W838×D490×R13mm" }
+      ],
+      "gallery": [
+        { "src": "images/HZ-EW8503SF-basket.jpg", "caption": "와이어바스켓" },
+        { "src": "images/HZ-EW8503SF-sponge.jpg", "caption": "수세미바스켓" },
+        { "src": "images/HZ-EW8503SF-cover.jpg", "caption": "스테인레스 덮개(엠보)" }
+      ]
+    },
+    {
+      "id": "HZ-E9001SF",
+      "category": "sink",
+      "model": "HZ-E9001SF",
+      "name": "엠보타입 나노코팅 폰테싱크볼 900",
+      "prices": [
+        { "amount": 300000 }
+      ],
+      "width": 900,
+      "install": ["under"],
+      "photo": "images/HZ-E9001SF.jpg",
+      "specs": [
+        { "label": "타입", "value": "언더싱크" },
+        { "label": "포장방식", "value": "박스포장" },
+        { "label": "재질(색상)", "value": "스테인레스 스틸 (STS304)" },
+        { "label": "구성품", "value": "사각싱크볼 + 와이어바스켓 2종 (와이어바스켓, 수세미바스켓)" }
+      ],
+      "sizes": [
+        { "label": "외관 사이즈", "value": "900×460mm" },
+        { "label": "내부 사이즈", "value": "850×410×228mm" },
+        { "label": "커팅 사이즈", "value": "W856×D416×R13mm" },
+        { "label": "코너 사이즈", "value": "R10" }
+      ],
+      "notes": ["스테인레스 덮개 별도"],
+      "gallery": [
+        { "src": "images/HZ-E9001SF-emboss.jpg", "caption": "엠보무늬" },
+        { "src": "images/HZ-E9001SF-basket.jpg", "caption": "와이어바스켓" },
+        { "src": "images/HZ-E9001SF-sponge.jpg", "caption": "수세미바스켓" }
+      ]
+    },
+    {
+      "id": "HZ-EW9802SF",
+      "category": "sink",
+      "model": "HZ-EW9802SF",
+      "name": "엠보타입 리폼사각 싱크볼(980폭)",
+      "prices": [
+        { "amount": 365000 }
+      ],
+      "width": 980,
+      "install": ["inset"],
+      "photo": "images/HZ-EW9802SF.jpg",
+      "specs": [
+        { "label": "타입", "value": "인셋싱크" },
+        { "label": "포장방식", "value": "박스 포장" },
+        { "label": "재질(색상)", "value": "스테인리스 스틸 (STS304), 나노코팅 / 상부 3.0T, 몸체 1.0T" },
+        { "label": "구성품", "value": "사각싱크볼 + 와이어바스켓 2종 (와이어바스켓, 수세미바스켓)" }
+      ],
+      "sizes": [
+        { "label": "외관 사이즈", "value": "980×525×228mm" },
+        { "label": "내부 사이즈", "value": "910×405mm" },
+        { "label": "코너 사이즈", "value": "R10" },
+        { "label": "배수구 사이즈", "value": "162" }
+      ],
+      "gallery": [
+        { "src": "images/HZ-EW9802SF-emboss.jpg", "caption": "엠보무늬" },
+        { "src": "images/HZ-EW9802SF-basket.jpg", "caption": "와이어바스켓" },
+        { "src": "images/HZ-EW9802SF-sponge.jpg", "caption": "수세미바스켓" }
+      ]
+    },
+    {
+      "id": "FC-TS100",
+      "category": "faucet",
+      "model": "FC-TS100",
+      "name": "폭포수 수전",
+      "prices": [
+        { "amount": 50000 }
+      ],
+      "photo": "images/FC-TS100.jpg",
+      "drawings": [
+        { "src": "images/FC-TS100-drawing.png", "caption": "도면 치수: 폭 250, 헤드 폭 37, 토수구~중심 216.9, 토수구 높이 251.8, 전체 높이 343, 몸통 높이 108" }
+      ]
+    },
+    {
+      "id": "FC-TS200",
+      "category": "faucet",
+      "model": "FC-TS200",
+      "name": "폭포수 4way수전",
+      "prices": [
+        { "amount": 61000 }
+      ],
+      "photo": "images/FC-TS200.jpg",
+      "drawings": [
+        { "src": "images/FC-TS200-drawing.png", "caption": "도면 치수: 암 길이 200, 토수구~중심 214, 토수구 높이 272, 전체 높이 350, 몸통 높이 225" }
+      ]
+    },
+    {
+      "id": "FC-US500",
+      "category": "faucet",
+      "model": "FC-US500",
+      "name": "고급 와이드 폭포",
+      "badge": "NEW",
+      "prices": [
+        { "amount": 180000 }
+      ],
+      "photo": "images/FC-US500.jpg",
+      "drawings": [
+        { "src": "images/FC-US500-drawing.png", "caption": "도면 치수: 전체 높이 397, 깊이 252, 폭 227, 본체 폭 181, 파이프 φ24, 토수구 높이 180, 본체 깊이 85, 본체 높이 53" }
+      ]
+    },
+    {
+      "id": "DRAIN-STS",
+      "category": "drain",
+      "model": "스텐배수구",
+      "name": "스텐배수구",
+      "prices": [
+        { "amount": 35000 }
+      ],
+      "photo": "images/DRAIN-STS.jpg",
+      "gallery": [
+        { "src": "images/DRAIN-STS-parts.jpg", "caption": "구성 사진" }
+      ]
+    },
+    {
+      "id": "DRAIN-STD",
+      "category": "drain",
+      "model": "일반배수구",
+      "name": "일반배수구",
+      "prices": [
+        { "amount": 13000 }
+      ],
+      "photo": "images/DRAIN-STD.jpg"
+    },
+    {
+      "id": "DRAIN-COVER",
+      "category": "drain",
+      "model": "스텐배수구 덮개",
+      "name": "스텐배수구 덮개",
+      "prices": [
+        { "amount": 13000 }
+      ],
+      "photo": "images/DRAIN-COVER.jpg"
+    },
+    {
+      "id": "EIC-30HBR251",
+      "category": "induction",
+      "model": "EIC-30HBR251",
+      "name": "베로 인덕션",
+      "prices": [
+        { "amount": 230000, "note": "설치비별도" }
+      ],
+      "photo": "images/EIC-30HBR251.jpg",
+      "features": ["터치 스위치", "1~9단계 온도 조절", "부스터 기능", "잠금 기능", "타이머", "일시정지 기능", "잔열 표시", "과열 방지 장치", "자동 전력 제어", "최대 전력 3,300W", "후드 연동", "거치대 사용 가능 : CF-DE361"],
+      "specs": [
+        { "label": "화구", "value": "인덕션 3구 (대화구 1구 1,800W(부스터 2,000W), 중화구 2구)" },
+        { "label": "최대 전력", "value": "3,300W" },
+        { "label": "전원", "value": "220V/60Hz" },
+        { "label": "중량", "value": "9.1kg" }
+      ],
+      "sizes": [
+        { "label": "외관 사이즈", "value": "W590×D520×H55mm" },
+        { "label": "상판 따내기 사이즈", "value": "W560×D480mm" },
+        { "label": "매입깊이", "value": "최소 75mm 이상 확보" }
+      ],
+      "drawings": [
+        { "src": "images/EIC-30HBR251-drawing.png", "caption": "제품·상판 따내기 치수" }
+      ]
+    },
+    {
+      "id": "TMA551-TMA550",
+      "category": "bathcare",
+      "model": "TMA551/TMA550-012F/FD",
+      "name": "경동나비엔 바스케어",
+      "prices": [
+        { "label": "에센스화이트/웜화이트(일반)", "amount": 330000, "note": "설치비별도" },
+        { "label": "에센스화이트/웜화이트(UV살균)", "amount": 380000, "note": "설치비별도" }
+      ],
+      "photo": "images/TMA551-TMA550.jpg",
+      "compare": {
+        "models": ["TMA551-012F/FD", "TMA550-012F/FD"],
+        "rows": [
+          { "group": "색상", "label": "", "values": ["웜화이트"] },
+          { "group": "크기", "label": "전체", "values": ["420(W) x 275(D) x 182(H)"] },
+          { "group": "크기", "label": "그릴(베이스+커버)", "values": ["420(W) x 275(D) x 27(H)"] },
+          { "group": "크기", "label": "본체(천장 매립)", "values": ["376(W) x 226(D) x 155(H)"] },
+          { "group": "크기", "label": "타공부", "values": ["380(W) x 230(D)"] },
+          { "group": "확장 배기(옵션)", "label": "", "values": ["X / O", "X / O"] },
+          { "group": "환기(배기)", "label": "CMH", "values": ["3단(120/90/60)"] },
+          { "group": "온풍", "label": "CMH", "values": ["3단(120/90/60)"] },
+          { "group": "제습", "label": "CMH", "values": ["단일풍량 120(온/냉)"] },
+          { "group": "드라이", "label": "CMH", "values": ["단일풍량 150(온/냉)"] },
+          { "group": "특장점", "label": "절전(배기)", "values": ["●", "●"] },
+          { "group": "특장점", "label": "예약(타이머)", "values": ["●", "●"] },
+          { "group": "특장점", "label": "UV LED", "values": ["●", "-"] },
+          { "group": "구성품", "label": "프리필터", "values": ["●", "●"] },
+          { "group": "구성품", "label": "리모컨", "values": ["●", "●"] }
+        ]
+      }
+    }
+  ]
+}
