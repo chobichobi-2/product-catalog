@@ -14,6 +14,7 @@
 | `js/app.js`, `js/home.js`, `js/views.js`, `js/filter.js` | 화면 전환·동작 / 홈·싱크볼 폭 비교 / 목록·상세 / 검색·필터 규칙 |
 | `fonts/`, `css/fonts.css` | Pretendard 글꼴 (OFL 라이선스) |
 | `tools/check.py`, `tools/cutout.py` | `products.json` 검사 / 싱크볼 투명 배경 이미지 만들기 |
+| `manifest.webmanifest`, `icons/`, `sw.js` | 홈 화면에 앱처럼 설치 / 아이콘 / 인터넷이 끊겨도 열기 |
 | `docs/확인필요.md` | 원본에서 불명확한 값 목록 |
 
 ## 내 컴퓨터에서 보기
@@ -71,6 +72,10 @@ python3 -m http.server 8000
 ## 홈 화면
 
 모든 제품군이 같은 크기로 나옵니다. 제품군 순서는 `categories`에 적힌 순서이고, 사진은 그 분류에서 맨 먼저 적힌 제품입니다. 다른 사진을 쓰려면 원하는 제품의 블록을 그 분류의 맨 앞으로 옮깁니다.
+
+## 홈 화면에 설치
+
+공개된 주소를 휴대폰으로 열어 설치합니다. 아이폰은 Safari에서 공유 → 홈 화면에 추가, 안드로이드는 Chrome 메뉴 → 홈 화면에 추가. 상호가 정해지면 `manifest.webmanifest`의 `name`, `short_name`과 `index.html`의 `apple-mobile-web-app-title`도 바꿉니다.
 
 ## 상호·연락처
 

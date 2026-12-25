@@ -162,3 +162,6 @@ try {
   document.body.dataset.screen = 'list';
   $('#count').textContent = '제품 정보를 불러오지 못했습니다. 잠시 후 새로고침해 주세요. (관리자: python3 tools/check.py 실행)';
 }
+
+// 홈 화면 설치·오프라인용. 지원하지 않는 환경에서는 그냥 넘어간다.
+navigator.serviceWorker?.register('sw.js').catch(() => {});
