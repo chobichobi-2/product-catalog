@@ -1,7 +1,7 @@
 // 홈 화면에 설치했을 때 인터넷이 끊겨도 열리게 한다.
 // 화면·데이터는 새 것을 먼저 받고(4초 안에 못 받으면 저장본), 사진·글꼴은 저장본을 먼저 쓰고 뒤에서 새로 받는다.
 const CACHE = 'catalog';
-const SHELL = ['./', 'css/fonts.css', 'css/style.css', 'css/print.css', 'js/app.js', 'js/home.js', 'js/views.js', 'js/filter.js', 'data/products.json'];
+const SHELL = ['./', 'css/fonts.css', 'css/style.css', 'css/print.css', 'js/app.js', 'js/install.js', 'js/home.js', 'js/views.js', 'js/filter.js', 'data/products.json'];
 
 self.addEventListener('install', (e) => e.waitUntil((async () => {
   const cache = await caches.open(CACHE);

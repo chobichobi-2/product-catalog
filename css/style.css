@@ -169,6 +169,14 @@ a.link { display: inline-flex; align-items: center; }
 .foot-links h3 { margin-bottom: 6px; font-size: .925rem; font-weight: 400; }
 .foot-links a { display: flex; align-items: center; min-height: 40px; text-decoration: none; }
 
+/* 설치 안내(QR로 들어왔을 때) */
+.install-bar { position: fixed; inset: auto 0 0; z-index: 6; display: flex; align-items: center; gap: 12px; padding: 14px 12px calc(14px + env(safe-area-inset-bottom)) 20px; background: var(--dark); color: #fff; box-shadow: 0 -1px 0 var(--dark-line); }
+.install-bar p { flex: 1; min-width: 0; }
+.install-bar strong, .install-bar span { display: block; }
+.install-bar span { color: #c5cbce; font-size: .95rem; }
+.install-bar .btn-main { border: 0; background: #fff; color: var(--ink); }
+.install-close { width: 44px; height: 44px; padding: 0; border: 0; background: none; color: #fff; }
+
 /* 상세 */
 .detail-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
 .detail-bar .path { margin: 0; }
